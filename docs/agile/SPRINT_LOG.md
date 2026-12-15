@@ -6,3 +6,6 @@
 
 ## 2026-12-15
 - First module: `cooling-load` (HVAC-MC-01), ported from EPC-291, with the invented example `office-floor` (CHG-001).
+
+## 2026-12-15
+- Owner decision: ASHRAE 62.1, ASHRAE Fundamentals and SMACNA are the base standards of the discipline; waiting for the documents in the library.
