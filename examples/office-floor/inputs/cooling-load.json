@@ -1,0 +1,21 @@
+{
+ "design": {"t_out_c": 35, "t_in_c": 24, "w_out_kg_kg": 0.0150, "w_in_kg_kg": 0.0093, "supply_delta_t_k": 10},
+ "air": {"density_kg_m3": 1.2, "cp_kj_kg_k": 1.006, "hfg_kj_kg": 2501},
+ "typical": {
+  "source": "typical values of the EPC-291 engine, to be confirmed by the project",
+  "person_sensible_w": 75,
+  "person_latent_w": 55,
+  "lighting_use_factor": 1.0,
+  "solar_peak_w_m2": {"N": 100, "E": 450, "S": 200, "W": 500, "H": 800},
+  "ventilation_ls": {"office": {"per_person_ls": 2.5, "per_m2_ls": 0.3}, "meeting_room": {"per_person_ls": 2.5, "per_m2_ls": 0.3}}
+ },
+ "spaces": [
+  {"id": "OF-1", "name": "Oficina abierta", "use": "office", "area_m2": 120, "height_m": 2.8, "occupants": 12, "lighting_w_m2": 9,
+   "equipment_w_m2": 15, "infiltration_ach": 0.3,
+   "envelope": [{"kind": "wall", "u_w_m2k": 0.8, "area_m2": 45}, {"kind": "window", "u_w_m2k": 3.0, "area_m2": 18, "shgc": 0.4, "orientation": "W"},
+                {"kind": "roof", "u_w_m2k": 0.5, "area_m2": 120, "delta_t_k": 18}]},
+  {"id": "SR-1", "name": "Sala de reuniones", "use": "meeting_room", "area_m2": 30, "height_m": 2.8, "occupants": 10, "lighting_w_m2": 10,
+   "equipment_w_m2": 5, "infiltration_ach": 0.3,
+   "envelope": [{"kind": "wall", "u_w_m2k": 0.8, "area_m2": 15}, {"kind": "window", "u_w_m2k": 3.0, "area_m2": 6, "shgc": 0.4, "orientation": "N"}]}
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "title": "Inputs of cooling-load",
+ "type": "object",
+ "properties": {
+  "air": {
+   "type": "object",
+   "properties": {
+    "cp_kj_kg_k": {
+     "type": "number"
+    },
+    "density_kg_m3": {
+     "type": "number"
+    },
+    "hfg_kj_kg": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "cp_kj_kg_k",
+    "density_kg_m3",
+    "hfg_kj_kg"
+   ],
+   "additionalProperties": false
+  },
+  "design": {
+   "type": "object",
+   "properties": {
+    "supply_delta_t_k": {
+     "type": "number"
+    },
+    "t_in_c": {
+     "type": "number"
+    },
+    "t_out_c": {
+     "type": "number"
+    },
+    "w_in_kg_kg": {
+     "type": "number"
+    },
+    "w_out_kg_kg": {
+     "type": "number"
+    }
+   },
+   "required": [
+    "supply_delta_t_k",
+    "t_in_c",
+    "t_out_c",
+    "w_in_kg_kg",
+    "w_out_kg_kg"
+   ],
+   "additionalProperties": false
+  },
+  "spaces": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "area_m2": {
+      "type": "number"
+     },
+     "envelope": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "area_m2": {
+         "type": "number"
+        },
+        "delta_t_k": {
+         "type": "number"
+        },
+        "kind": {
+         "type": "string"
+        },
+        "orientation": {
+         "type": "string"
+        },
+        "shgc": {
+         "type": "number"
+        },
+        "u_w_m2k": {
+         "type": "number"
+        }
+       },
+       "additionalProperties": false,
+       "required": [
+        "area_m2",
+        "kind",
+        "u_w_m2k"
+       ]
+      }
+     },
+     "equipment_w_m2": {
+      "type": "number"
+     },
+     "height_m": {
+      "type": "number"
+     },
+     "id": {
+      "type": "string"
+     },
+     "infiltration_ach": {
+      "type": "number"
+     },
+     "lighting_w_m2": {
+      "type": "number"
+     },
+     "name": {
+      "type": "string"
+     },
+     "occupants": {
+      "type": "number"
+     },
+     "use": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "area_m2",
+     "envelope",
+     "equipment_w_m2",
+     "height_m",
+     "id",
+     "infiltration_ach",
+     "lighting_w_m2",
+     "name",
+     "occupants",
+     "use"
+    ]
+   }
+  },
+  "typical": {
+   "type": "object",
+   "properties": {
+    "lighting_use_factor": {
+     "type": "number"
+    },
+    "person_latent_w": {
+     "type": "number"
+    },
+    "person_sensible_w": {
+     "type": "number"
+    },
+    "solar_peak_w_m2": {
+     "type": "object",
+     "properties": {
+      "E": {
+       "type": "number"
+      },
+      "H": {
+       "type": "number"
+      },
+      "N": {
+       "type": "number"
+      },
+      "S": {
+       "type": "number"
+      },
+      "W": {
+       "type": "number"
+      }
+     },
+     "required": [
+      "E",
+      "H",
+      "N",
+      "S",
+      "W"
+     ],
+     "additionalProperties": false
+    },
+    "source": {
+     "type": "string"
+    },
+    "ventilation_ls": {
+     "type": "object",
+     "properties": {
+      "meeting_room": {
+       "type": "object",
+       "properties": {
+        "per_m2_ls": {
+         "type": "number"
+        },
+        "per_person_ls": {
+         "type": "number"
+        }
+       },
+       "required": [
+        "per_m2_ls",
+        "per_person_ls"
+       ],
+       "additionalProperties": false
+      },
+      "office": {
+       "type": "object",
+       "properties": {
+        "per_m2_ls": {
+         "type": "number"
+        },
+        "per_person_ls": {
+         "type": "number"
+        }
+       },
+       "required": [
+        "per_m2_ls",
+        "per_person_ls"
+       ],
+       "additionalProperties": false
+      }
+     },
+     "required": [
+      "meeting_room",
+      "office"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "lighting_use_factor",
+    "person_latent_w",
+    "person_sensible_w",
+    "solar_peak_w_m2",
+    "source",
+    "ventilation_ls"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "air",
+  "design",
+  "spaces",
+  "typical"
+ ],
+ "additionalProperties": false
+}

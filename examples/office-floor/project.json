@@ -1,0 +1,11 @@
+{
+ "id": "example-office-floor",
+ "discipline": "hvac",
+ "system_type": "commercial",
+ "modules": [
+  "cooling-load"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}

@@ -1,0 +1,9 @@
+{
+ "parts_header": "| Space | Conduction (W) | Solar (W) | People (W) | Lighting (W) | Equipment (W) | Infiltration (W) | Ventilation (W) | Total (W) |",
+ "totals_header": "| Space | Sensible (W) | Latent (W) | Total (kW) | Sensible heat ratio | Supply air (L/s) | Outdoor air (L/s) |",
+ "matters": {
+  "typical": "The gains per person, the solar peaks of each orientation and the outdoor air rates of each use are typical values the project declares, not values of a standard: they must be confirmed before equipment is selected.",
+  "heat_loss": "In space {space} the sensible load is negative at the design hour: it loses heat and needs no cooling.",
+  "method": "The method is steady at a single design hour: it does not consider the thermal mass of the envelope nor the delay of the solar gains, so the load is a bound and not the hour-by-hour balance."
+ }
+}

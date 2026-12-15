@@ -1,0 +1,9 @@
+{
+ "parts_header": "| Local | Conducción (W) | Solar (W) | Personas (W) | Iluminación (W) | Equipos (W) | Infiltración (W) | Ventilación (W) | Total (W) |",
+ "totals_header": "| Local | Sensible (W) | Latente (W) | Total (kW) | Factor de calor sensible | Aire de impulsión (L/s) | Aire exterior (L/s) |",
+ "matters": {
+  "typical": "Las ganancias por persona, los picos de radiación solar de cada orientación y los caudales de aire exterior por uso son valores típicos que declara el proyecto, no valores de una norma: deben confirmarse antes de seleccionar equipos.",
+  "heat_loss": "En el local {space} la carga sensible es negativa a la hora de diseño: pierde calor y no necesita refrigeración.",
+  "method": "El método es estacionario a una sola hora de diseño: no considera la inercia térmica de los cerramientos ni el desfase de las ganancias solares, por lo que la carga es una cota y no el balance hora por hora."
+ }
+}

@@ -10,8 +10,13 @@ Scope: hvac engineering harness. One discipline is finished before the next star
 | ID | Epic | Goal | PRD | Priority | Status |
 |---|---|---|---|---|---|
 | EP-001 | Foundation | Engine ready and the shared facts of every hvac study in one design basis, fed by standards data. | `docs/specs/epics/EP-001-foundation.md` | 1 | in progress |
-| EP-002 | Thermal loads | Compute heating and cooling loads of every space. | `docs/specs/epics/EP-002-thermal-loads.md` | 1 | open |
+| EP-002 | Thermal loads | Compute heating and cooling loads of every space. | `docs/specs/epics/EP-002-thermal-loads.md` | 1 | in progress |
 | EP-003 | Air distribution and ventilation | Size ducts, fans and air flows. | `docs/specs/epics/EP-003-air-distribution-and-ventilation.md` | 2 | open |
 | EP-004 | Refrigeration and equipment | Select the plant that serves the loads. | `docs/specs/epics/EP-004-refrigeration-and-equipment.md` | 2 | open |
 | EP-005 | Deliverables | Issue the documents of the discipline in Spanish and English, rebuilt from templates on every run. | `docs/specs/epics/EP-005-deliverables.md` | 3 | open |
 | EP-006 | Contracts and integration | Exchange data with the other harnesses only through the versioned communication contract. | `docs/specs/epics/EP-006-contracts-and-integration.md` | 2 | open |
+
+## Changes
+| ID | Change | Impact | Paths | Priority | Status |
+|---|---|---|---|---|---|
+| CHG-001 | `cooling-load` (HVAC-MC-01) ported from EPC-291: steady cooling load at one design hour per space, supply and outdoor air. Still open: no standard in the library for design conditions, gains or ventilation rates (all declared by the project as typical values to confirm); no thermal mass or hour-by-hour balance; no heating load. | First loads exist for ducts and plant; every typical value waits for a source. | `src/hvacharness/modules/cooling_load/` | 1 | in progress |

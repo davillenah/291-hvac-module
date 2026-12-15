@@ -13,7 +13,7 @@ Compute heating and cooling loads of every space.
 What belongs to another harness: it is reached only through the communication contract (rule 9).
 
 ## Stories
-- [ ] `cooling-load` module.
+- [x] `cooling-load` module (CHG-001 keeps what is open).
 - [ ] `heating-load` module.
 
 ## Source in EPC-291

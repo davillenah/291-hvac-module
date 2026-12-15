@@ -10,4 +10,5 @@ project data are never copied. Norm values keep the status `pending review` unti
 ## Origins
 | Module | Source in EPC-291 (`harness/src/engines/` unless stated) | Ported |
 |---|---|---|
-| thermal loads, air distribution | calculation/hvac | not yet |
+| cooling load (`cooling-load`) | calculation/hvac (`loads.py`, `pipeline.py`), branch `dev` | 2026-12-15: formulas kept; the typical values and the air coefficients (1.23 and 3010) became project inputs, the coefficients now rho cp and rho hfg of the declared air |
+| heating load, air distribution | calculation/hvac | not yet |

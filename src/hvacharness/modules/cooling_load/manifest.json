@@ -1,0 +1,15 @@
+{
+  "id": "cooling-load",
+  "version": "1.0.0",
+  "title": "Cooling load of the spaces (HVAC-MC-01)",
+  "question": "Which sensible and latent cooling load does each space have at the design hour, which supply air removes it and which outdoor air does it need?",
+  "covers": "air-conditioned spaces by the basic steady method at one design hour: conduction, peak solar gain of windows, people, lighting, equipment, infiltration and ventilation; no thermal mass or hour-by-hour balance",
+  "entry_point": "hvacharness.modules.cooling_load.module:CoolingLoadModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Cargas_Termicas", "HVAC-MC-01_Carga_de_Refrigeracion"],
+    "en": ["01_Thermal_Loads", "HVAC-MC-01_Cooling_Load"]
+  },
+  "requires": [],
+  "publishes": ["hvac.space_loads", "hvac.total_load"]
+}
